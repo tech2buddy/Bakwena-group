@@ -1,0 +1,63 @@
+{
+  "id": "d7ca9358-275e-4bf3-ba4a-d86a25a67e23",
+  "reference": "GEYFSP-2027-R3GGD8",
+  "applicantType": "individual",
+  "fullName": "Kagiso Mokoena",
+  "email": "kagiso.mokoena41@example.com",
+  "phone": "+27785856818",
+  "idNumber": "0412178638083",
+  "dateOfBirth": "2004-12-16",
+  "ageAtClose": 22,
+  "declinedDeclarations": [
+    "5.3"
+  ],
+  "answers": {
+    "citizen": "yes",
+    "resident": "yes",
+    "poultry_interest": "yes",
+    "id_number": "0412178638083",
+    "applicant_type": "individual",
+    "email": "kagiso.mokoena41@example.com",
+    "phone": "+27785856818",
+    "can_afford": "yes",
+    "sign_name": "Kagiso Mokoena",
+    "confirm_true": "yes",
+    "confirm_popia": "yes",
+    "h_structure": "yes",
+    "h_predator": "yes",
+    "h_ventilation": "no",
+    "h_lockable": "yes",
+    "h_chick_feeders": "yes",
+    "h_heat": "yes",
+    "h_bedding": "yes",
+    "h_layer_feeders": "yes",
+    "h_water": "yes",
+    "income_sources": [
+      "Family allowance"
+    ],
+    "d_5_1": "yes",
+    "d_5_2": "yes",
+    "d_5_3": "no",
+    "d_5_4": "yes",
+    "d_5_5": "yes",
+    "full_name": "Kagiso Mokoena",
+    "address": "1193 Mabaso Street",
+    "city": "Kempton Park",
+    "postal_code": "1749",
+    "education": "Master's degree",
+    "gender": "Male",
+    "disability": "no",
+    "poultry_active": "no"
+  },
+  "documents": {
+    "doc_cv": "44637926-94ec-41a8-bf9f-4611ce1fa811",
+    "doc_references": "e3ded75b-b53e-4ca9-a99f-0a33fb5ed8b9",
+    "doc_id": "406e0a16-9259-4c06-8928-77e6019393dd",
+    "doc_site_address": "0fa42c97-ce49-4113-b5b2-90a7f1c70b22",
+    "doc_education": "b5cd2f42-fcf5-4d8d-b869-9a93599add41",
+    "doc_personal_address": "8979ec08-e16f-4e53-b571-3c6ac58da4e7"
+  },
+  "status": "submitted",
+  "createdAt": "2026-11-30T17:29:46.182Z",
+  "demo": true
+}

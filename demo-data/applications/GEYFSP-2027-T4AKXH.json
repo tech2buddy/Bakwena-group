@@ -1,0 +1,63 @@
+{
+  "id": "cf01687b-4411-4134-8db1-abce3b0763ab",
+  "reference": "GEYFSP-2027-T4AKXH",
+  "applicantType": "individual",
+  "fullName": "Bongani Mabena",
+  "email": "bongani.mabena39@example.com",
+  "phone": "+27785862053",
+  "idNumber": "9101237729089",
+  "dateOfBirth": "1991-01-22",
+  "ageAtClose": 35,
+  "declinedDeclarations": [
+    "5.3"
+  ],
+  "answers": {
+    "citizen": "yes",
+    "resident": "yes",
+    "poultry_interest": "yes",
+    "id_number": "9101237729089",
+    "applicant_type": "individual",
+    "email": "bongani.mabena39@example.com",
+    "phone": "+27785862053",
+    "can_afford": "yes",
+    "sign_name": "Bongani Mabena",
+    "confirm_true": "yes",
+    "confirm_popia": "yes",
+    "h_structure": "no",
+    "h_predator": "yes",
+    "h_ventilation": "no",
+    "h_lockable": "no",
+    "h_chick_feeders": "yes",
+    "h_heat": "yes",
+    "h_bedding": "yes",
+    "h_layer_feeders": "yes",
+    "h_water": "yes",
+    "income_sources": [
+      "Self-employed"
+    ],
+    "d_5_1": "yes",
+    "d_5_2": "yes",
+    "d_5_3": "no",
+    "d_5_4": "yes",
+    "d_5_5": "yes",
+    "full_name": "Bongani Mabena",
+    "address": "1564 Moshoeshoe Street",
+    "city": "Vosloorus",
+    "postal_code": "1494",
+    "education": "Diploma / Bachelor's degree",
+    "gender": "Male",
+    "disability": "no",
+    "poultry_active": "yes"
+  },
+  "documents": {
+    "doc_cv": "b485be75-0f02-4a32-a6af-8964d7ab86fb",
+    "doc_references": "3d740d9a-bc77-4824-9348-a1cbedec48f3",
+    "doc_id": "28933821-1857-433b-ac5a-7a937354d1e9",
+    "doc_site_address": "57a1e0ec-1935-4820-96fd-304319bf72fc",
+    "doc_education": "91d9a0de-5ab8-4ed0-b06b-2552c3efcec6",
+    "doc_personal_address": "337cfded-97d4-46b0-8423-e92339ca79be"
+  },
+  "status": "submitted",
+  "createdAt": "2026-11-24T08:29:46.837Z",
+  "demo": true
+}

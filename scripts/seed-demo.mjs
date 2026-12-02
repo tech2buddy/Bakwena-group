@@ -1,10 +1,12 @@
-// Fills .data/ with fictional sample applications so the admin dashboard can be previewed locally.
-// Development only: production uses Supabase and never reads .data/.  Run:  node scripts/seed-demo.mjs
+// Fills a folder with fictional sample applications so the admin dashboard can be previewed.
+//   node scripts/seed-demo.mjs             -> .data/      (local development)
+//   node scripts/seed-demo.mjs demo-data   -> demo-data/  (committed; used by demo mode, GEYFSP_DEMO=1)
+// Every person, ID number and document in it is made up. Production uses Supabase and never reads these folders.
 import { mkdir, writeFile, rm } from "node:fs/promises";
 import { randomUUID } from "node:crypto";
 import path from "node:path";
 
-const DIR = path.join(process.cwd(), ".data");
+const DIR = path.resolve(process.cwd(), process.argv[2] ?? ".data");
 let seed = 20270115;
 const rnd = () => (seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648;
 const pick = (a) => a[Math.floor(rnd() * a.length)];
@@ -178,4 +180,4 @@ for (let i = 0; i < N; i++) {
 }
 await writeFile(path.join(DIR, "admin", "audit.json"), JSON.stringify(audit, null, 2));
 await writeFile(path.join(DIR, "admin", "checks.json"), JSON.stringify(checks, null, 2));
-console.log(`Seeded ${N} fictional applications into .data/`);
+console.log(`Seeded ${N} fictional applications into ${path.relative(process.cwd(), DIR)}/`);

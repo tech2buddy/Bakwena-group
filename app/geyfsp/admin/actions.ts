@@ -4,7 +4,7 @@ import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
 import { checkCredentials, getAdmin } from "@/lib/admin/auth";
-import { isPreviewOnly } from "@/lib/store";
+import { isDemo, isPreviewOnly } from "@/lib/store";
 import { addNote, setDocumentCheck, setStatus } from "@/lib/admin/data";
 import { isStatus } from "@/lib/admin/model";
 import { SESSION_COOKIE, SESSION_HOURS, sealSession } from "@/lib/admin/session";
@@ -27,7 +27,7 @@ export async function login(_prev: LoginState, form: FormData): Promise<LoginSta
     return { error: "Too many attempts. Please wait 15 minutes and try again.", email };
   }
 
-  if (isPreviewOnly()) return { error: "This is a preview of the site. Admin sign-in opens when the site goes live.", email };
+  if (isPreviewOnly() && !isDemo()) return { error: "This is a preview of the site. Admin sign-in opens when the site goes live.", email };
 
   let admin = null;
   try {

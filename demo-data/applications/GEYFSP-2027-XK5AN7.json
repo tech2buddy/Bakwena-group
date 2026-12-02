@@ -1,0 +1,63 @@
+{
+  "id": "93cb2f09-0994-4fb5-8817-a3330f8a8353",
+  "reference": "GEYFSP-2027-XK5AN7",
+  "applicantType": "individual",
+  "fullName": "Bongani Sithole",
+  "email": "bongani.sithole20@example.com",
+  "phone": "+27735511551",
+  "idNumber": "0201119239089",
+  "dateOfBirth": "2002-01-10",
+  "ageAtClose": 24,
+  "declinedDeclarations": [
+    "5.5"
+  ],
+  "answers": {
+    "citizen": "yes",
+    "resident": "yes",
+    "poultry_interest": "yes",
+    "id_number": "0201119239089",
+    "applicant_type": "individual",
+    "email": "bongani.sithole20@example.com",
+    "phone": "+27735511551",
+    "can_afford": "yes",
+    "sign_name": "Bongani Sithole",
+    "confirm_true": "yes",
+    "confirm_popia": "yes",
+    "h_structure": "yes",
+    "h_predator": "yes",
+    "h_ventilation": "yes",
+    "h_lockable": "no",
+    "h_chick_feeders": "yes",
+    "h_heat": "yes",
+    "h_bedding": "yes",
+    "h_layer_feeders": "yes",
+    "h_water": "yes",
+    "income_sources": [
+      "Family allowance"
+    ],
+    "d_5_1": "yes",
+    "d_5_2": "yes",
+    "d_5_3": "yes",
+    "d_5_4": "yes",
+    "d_5_5": "no",
+    "full_name": "Bongani Sithole",
+    "address": "396 Moshoeshoe Street",
+    "city": "Springs",
+    "postal_code": "1692",
+    "education": "Nated courses (N4, N6, etc.)",
+    "gender": "Male",
+    "disability": "no",
+    "poultry_active": "yes"
+  },
+  "documents": {
+    "doc_cv": "0b213b4a-dc8c-4b22-939d-233fd44ceb6c",
+    "doc_references": "6d0a1632-6de7-45dd-b8bb-0f3a726211f9",
+    "doc_id": "4823653b-5291-490f-9b44-10aa5a85fe8f",
+    "doc_site_address": "b9b8bce1-a98d-4631-af83-0a3317c936c3",
+    "doc_education": "a3de675f-6a7b-4a52-a206-9681d549b26f",
+    "doc_personal_address": "d3d3aa1e-62db-40ab-88db-23cb93cef008"
+  },
+  "status": "under_review",
+  "createdAt": "2026-11-28T20:49:47.805Z",
+  "demo": true
+}

@@ -128,6 +128,14 @@ The **screening score** (out of 100) is only a sorting aid: housing and equipmen
 - Documents are streamed to signed-in admins only. The storage bucket stays private.
 - `/geyfsp/admin` pages are `noindex` and `no-store`.
 
+### Demo on a hosted preview (Vercel)
+
+For showing the client before Supabase exists. In the Vercel project → Settings → Environment Variables, add
+`GEYFSP_DEMO=1`, `DEMO_ADMIN_EMAIL`, `DEMO_ADMIN_PASSWORD` (8+ characters) and optionally `DEMO_ADMIN_NAME`, then redeploy.
+`/geyfsp/admin` then runs on the 58 fictional applications in `demo-data/` (regenerate with
+`node scripts/seed-demo.mjs demo-data`). Notes and status changes work but reset when the server restarts.
+The public application form stays closed with a "preview" message. Never set `GEYFSP_DEMO` on the live site.
+
 ### Previewing locally
 
 1. Run `node scripts/seed-demo.mjs` to create 58 fictional applications in `.data/`.

@@ -1,0 +1,62 @@
+{
+  "id": "83afdb54-9f9d-4573-bb00-f64750169751",
+  "reference": "GEYFSP-2027-8D4ZMT",
+  "applicantType": "individual",
+  "fullName": "Mpho Baloyi",
+  "email": "mpho.baloyi43@example.com",
+  "phone": "+27790961652",
+  "idNumber": "0404053341081",
+  "dateOfBirth": "2004-04-04",
+  "ageAtClose": 22,
+  "declinedDeclarations": [
+    "5.2"
+  ],
+  "answers": {
+    "citizen": "yes",
+    "resident": "yes",
+    "poultry_interest": "yes",
+    "id_number": "0404053341081",
+    "applicant_type": "individual",
+    "email": "mpho.baloyi43@example.com",
+    "phone": "+27790961652",
+    "can_afford": "yes",
+    "sign_name": "Mpho Baloyi",
+    "confirm_true": "yes",
+    "confirm_popia": "yes",
+    "h_structure": "no",
+    "h_predator": "yes",
+    "h_ventilation": "yes",
+    "h_lockable": "yes",
+    "h_chick_feeders": "yes",
+    "h_heat": "no",
+    "h_bedding": "no",
+    "h_layer_feeders": "no",
+    "h_water": "no",
+    "income_sources": [
+      "Family allowance"
+    ],
+    "d_5_1": "yes",
+    "d_5_2": "no",
+    "d_5_3": "yes",
+    "d_5_4": "yes",
+    "d_5_5": "yes",
+    "full_name": "Mpho Baloyi",
+    "address": "2889 Mabaso Street",
+    "city": "Alberton",
+    "postal_code": "1515",
+    "education": "ABET / No formal education",
+    "gender": "Female",
+    "disability": "no",
+    "poultry_active": "yes"
+  },
+  "documents": {
+    "doc_cv": "ca472aea-0e50-45e7-988c-eb121c8a9c08",
+    "doc_id": "d0df764e-c4bf-4e68-aa5f-f3cd86dbc606",
+    "doc_site_address": "60c72ce4-4557-437f-a235-0afb8c8fd3ab",
+    "doc_education": "d1d11911-8e0d-4c5f-8675-ddaf666c2290",
+    "doc_personal_address": "fd20ad66-fdb8-4dd9-b951-08c952b93682"
+  },
+  "status": "submitted",
+  "createdAt": "2026-11-28T16:06:59.383Z",
+  "demo": true
+}

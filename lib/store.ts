@@ -1,6 +1,8 @@
 import "server-only";
 import { randomUUID, randomInt } from "node:crypto";
 import { mkdir, readFile, writeFile, access, readdir } from "node:fs/promises";
+import { cpSync, existsSync } from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 
@@ -27,7 +29,24 @@ export type NewApplication = {
 };
 
 export const BUCKET = "geyfsp-documents";
-export const LOCAL_DIR = path.join(process.cwd(), ".data");
+/**
+ * Demo mode (GEYFSP_DEMO=1, no Supabase): the admin dashboard runs on the fictional sample in `demo-data/`, so it can be
+ * shown to the client from a hosted preview. A working copy goes to the temp folder (the only writable place on Vercel),
+ * so notes and status changes work during a meeting; they reset whenever the server restarts. The public forms stay closed.
+ * Never set GEYFSP_DEMO on the live site. It is ignored anyway once Supabase is configured.
+ */
+const DEMO = process.env.GEYFSP_DEMO === "1";
+export const LOCAL_DIR = DEMO ? path.join(os.tmpdir(), "geyfsp-demo") : path.join(process.cwd(), ".data");
+
+export function isDemo(): boolean {
+  return DEMO && !supabase();
+}
+
+function ensureDemoData() {
+  if (!existsSync(path.join(LOCAL_DIR, "applications"))) {
+    cpSync(path.join(process.cwd(), "demo-data"), LOCAL_DIR, { recursive: true });
+  }
+}
 
 export function supabase(): SupabaseClient | null {
   const url = process.env.SUPABASE_URL;
@@ -47,6 +66,10 @@ export const PREVIEW_MESSAGE = "This is a preview of the site. Online applicatio
 export function requireBackend(): SupabaseClient | "local" {
   const sb = supabase();
   if (sb) return sb;
+  if (isDemo()) {
+    ensureDemoData();
+    return "local";
+  }
   if (process.env.NODE_ENV === "production" && process.env.GEYFSP_LOCAL_STORE !== "1") {
     throw new Error("Storage is not configured: set SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY.");
   }

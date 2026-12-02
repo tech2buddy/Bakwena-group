@@ -24,8 +24,15 @@ function fromB64url(s: string): Uint8Array<ArrayBuffer> {
   return out;
 }
 
+/** Demo mode only (fictional data): derive the signing key from the demo login, so the preview needs no extra secret. */
+function demoSecret(): string | undefined {
+  const pass = process.env.DEMO_ADMIN_PASSWORD;
+  if (process.env.GEYFSP_DEMO !== "1" || process.env.SUPABASE_URL || !pass) return undefined;
+  return `geyfsp-demo-session/${process.env.DEMO_ADMIN_EMAIL ?? ""}/${pass}`.padEnd(32, ".");
+}
+
 async function key(): Promise<CryptoKey> {
-  const secret = process.env.ADMIN_SESSION_SECRET;
+  const secret = process.env.ADMIN_SESSION_SECRET || demoSecret();
   if (!secret || secret.length < 32) throw new Error("ADMIN_SESSION_SECRET must be set to at least 32 random characters.");
   return crypto.subtle.importKey("raw", enc.encode(secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign", "verify"]);
 }

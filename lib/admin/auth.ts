@@ -29,10 +29,11 @@ async function safeEqual(a: string, b: string): Promise<boolean> {
 }
 
 function devAdmin(): (Admin & { password: string }) | null {
-  const email = process.env.DEV_ADMIN_EMAIL;
-  const password = process.env.DEV_ADMIN_PASSWORD;
+  // DEMO_ADMIN_* is the login for demo mode on a hosted preview; DEV_ADMIN_* is the local .env.local login.
+  const email = process.env.DEMO_ADMIN_EMAIL || process.env.DEV_ADMIN_EMAIL;
+  const password = process.env.DEMO_ADMIN_PASSWORD || process.env.DEV_ADMIN_PASSWORD;
   if (!email || !password || password.length < 8) return null;
-  return { email: norm(email), name: process.env.DEV_ADMIN_NAME ?? "Programme admin", password };
+  return { email: norm(email), name: process.env.DEMO_ADMIN_NAME || process.env.DEV_ADMIN_NAME || "Programme admin", password };
 }
 
 /** Looks the email up in the admin list. Returns null if it is not an active admin. */

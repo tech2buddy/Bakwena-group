@@ -1,0 +1,63 @@
+{
+  "id": "8f2fc666-5caa-4159-82c0-cb464480ec39",
+  "reference": "GEYFSP-2027-N7EPNE",
+  "applicantType": "individual",
+  "fullName": "Neo Shabalala",
+  "email": "neo.shabalala22@example.com",
+  "phone": "+27710896791",
+  "idNumber": "9507177378085",
+  "dateOfBirth": "1995-07-16",
+  "ageAtClose": 31,
+  "declinedDeclarations": [
+    "5.3"
+  ],
+  "answers": {
+    "citizen": "yes",
+    "resident": "yes",
+    "poultry_interest": "yes",
+    "id_number": "9507177378085",
+    "applicant_type": "individual",
+    "email": "neo.shabalala22@example.com",
+    "phone": "+27710896791",
+    "can_afford": "yes",
+    "sign_name": "Neo Shabalala",
+    "confirm_true": "yes",
+    "confirm_popia": "yes",
+    "h_structure": "yes",
+    "h_predator": "yes",
+    "h_ventilation": "yes",
+    "h_lockable": "yes",
+    "h_chick_feeders": "yes",
+    "h_heat": "yes",
+    "h_bedding": "yes",
+    "h_layer_feeders": "no",
+    "h_water": "yes",
+    "income_sources": [
+      "Full salaried income"
+    ],
+    "d_5_1": "yes",
+    "d_5_2": "yes",
+    "d_5_3": "no",
+    "d_5_4": "yes",
+    "d_5_5": "yes",
+    "full_name": "Neo Shabalala",
+    "address": "1615 Khumalo Street",
+    "city": "Germiston",
+    "postal_code": "1490",
+    "education": "ABET / No formal education",
+    "gender": "Male",
+    "disability": "no",
+    "poultry_active": "no"
+  },
+  "documents": {
+    "doc_cv": "0bb518e7-e680-42f8-ab71-4481126a9469",
+    "doc_references": "9fbd29f5-aef7-40fd-95fd-1db3c85d932c",
+    "doc_id": "4fc5b831-634d-4228-ad1c-761dfe816d5b",
+    "doc_site_address": "4ceda295-1386-48a8-be9c-edc5cdb33575",
+    "doc_education": "a4ef0b09-7620-44dd-b96f-5a3b6c1a8247",
+    "doc_personal_address": "4d21a659-e82b-4ea9-a13a-fb76944b1e43"
+  },
+  "status": "under_review",
+  "createdAt": "2026-11-28T10:04:40.643Z",
+  "demo": true
+}

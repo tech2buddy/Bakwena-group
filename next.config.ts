@@ -3,6 +3,10 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   // cacheComponents (and partialPrefetching, which needs it) stay OFF: the Cloudflare adapter does not support
   // them yet, and with them on, pages hang in Cloudflare's runtime. Re-test with `npm run cf:preview` before enabling.
+  // Demo mode on Vercel reads the fictional sample in demo-data/ at runtime, so ship it with the server functions.
+  // (Vercel only: the Cloudflare build stays small.)
+  ...(process.env.VERCEL ? { outputFileTracingIncludes: { "/**": ["./demo-data/**/*"] } } : {}),
+
   turbopack: {
     // Pin the project root (a stray package-lock.json higher up confuses root detection).
     root: process.cwd(),

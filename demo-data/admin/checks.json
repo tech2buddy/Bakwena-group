@@ -1,0 +1,517 @@
+{
+  "f36e1596-e9e0-4fca-ba56-d58187982603": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-19T16:32:17.391Z"
+  },
+  "1fc48c77-9fe5-4b47-a0b1-37ace63ffa84": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-19T16:44:17.391Z"
+  },
+  "becf23d0-3304-4809-84ee-1f298467e7f5": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-19T16:56:17.391Z"
+  },
+  "144e185a-ee19-4bf0-b0c1-07b48bdea9c8": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-19T17:08:17.391Z"
+  },
+  "1da991c9-e0fb-4a8f-9a4b-0849fd841fdd": {
+    "verified": false,
+    "by": "Programme admin",
+    "at": "2026-11-22T10:06:15.520Z"
+  },
+  "5d13542c-202e-4922-82f6-05dfec297776": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-22T10:18:15.520Z"
+  },
+  "aa253640-709a-49e4-a501-7d16b5c1d713": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-22T10:30:15.520Z"
+  },
+  "9ab19859-dfc5-4b4d-a4aa-94241a113ed7": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-22T10:42:15.520Z"
+  },
+  "ef7b8e06-96c8-48af-8d68-add53680eacb": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-22T10:54:15.520Z"
+  },
+  "8991ba2f-48f6-4382-bd3e-91637ed22155": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-23T10:51:31.260Z"
+  },
+  "6213b592-2da0-4fe3-a166-9af808b89e4a": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-23T11:03:31.260Z"
+  },
+  "dc7ccddf-332e-4120-8a97-21827135d204": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-23T11:15:31.260Z"
+  },
+  "5e9ced92-3f6f-4837-9e1e-32d73a439b07": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-23T11:27:31.260Z"
+  },
+  "9536c830-5870-4c9c-ad63-fdcf5056adfd": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-23T11:39:31.260Z"
+  },
+  "cf3bcf5e-339d-4047-9bc9-5eb8c941b1b6": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-23T11:51:31.260Z"
+  },
+  "caf25619-d805-41d8-8f76-ba59b9c3d71d": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-20T23:45:10.544Z"
+  },
+  "302b4ab3-889a-4e11-b2d1-2dab868c20d3": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-20T23:57:10.544Z"
+  },
+  "50a5c37d-6356-419e-aac9-a844dcf6b0cd": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-21T00:09:10.544Z"
+  },
+  "3c90a226-d9b7-47fc-a8ec-5cc9434725b3": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-21T00:21:10.544Z"
+  },
+  "ed9be978-94ba-42fa-984c-4eb37ff7eae3": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-21T00:33:10.544Z"
+  },
+  "801fb722-92e5-430d-95d7-4f1ccb06cf11": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-22T23:54:50.996Z"
+  },
+  "0a20a200-acc1-40f4-ae8d-a587f578d871": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-23T00:06:50.996Z"
+  },
+  "e048dda9-1118-4dff-9c26-8c1868ad37a1": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-23T00:18:50.996Z"
+  },
+  "bd26f623-ec83-4abe-b26c-d59867c80576": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-23T00:30:50.996Z"
+  },
+  "cc806ae7-8a10-4978-8aaa-3063d554e8d2": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-23T00:42:50.996Z"
+  },
+  "a19f619e-d299-49ba-be7d-7a8d7769035f": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-28T05:17:36.309Z"
+  },
+  "49bb058c-d151-4d6c-b9c9-83c1b114e40a": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-28T05:29:36.309Z"
+  },
+  "0909fa35-0996-4a8a-9499-746263269dad": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-28T05:41:36.309Z"
+  },
+  "62a724bc-8fd8-4e35-9c92-35cb5e40bd14": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-28T05:53:36.309Z"
+  },
+  "0e3217bb-b33d-41f5-8a39-6c3a711a8599": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-28T06:05:36.309Z"
+  },
+  "fded8f0e-8f5a-49ac-938a-24fd72deaab9": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-24T12:42:26.015Z"
+  },
+  "50868d27-5df7-4880-b104-2216b81c967d": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-24T12:54:26.015Z"
+  },
+  "d9495fdd-e79b-4053-80b6-4b68db1d75ef": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-24T13:06:26.015Z"
+  },
+  "c90d6ece-2b32-4db0-8473-8787f5435349": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-27T05:28:17.379Z"
+  },
+  "54fae747-2a45-4018-931a-9d6842795235": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-27T05:40:17.379Z"
+  },
+  "1365dc2c-6b64-49b8-828a-ae57751ec555": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-27T05:52:17.379Z"
+  },
+  "625cdad7-83ac-403b-a523-440b6f5b35a6": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-27T06:04:17.379Z"
+  },
+  "416e519f-1b06-4281-9699-3794e4b7c8de": {
+    "verified": false,
+    "by": "Selection panel",
+    "at": "2026-11-27T06:16:17.379Z"
+  },
+  "3abb451c-f7db-4249-9c60-1e44bf3b9738": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-27T06:28:17.379Z"
+  },
+  "e1c07217-5fc7-44c9-b2fa-bd2858f85d15": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-24T19:40:04.230Z"
+  },
+  "135f4942-bfb8-49b4-8b8c-9ad1f2fcb104": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-24T19:52:04.230Z"
+  },
+  "cbb539b6-1c39-4637-a957-29867aaf11ab": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-24T20:04:04.230Z"
+  },
+  "82b10439-d1df-4b26-b815-8252ccd8cc8c": {
+    "verified": false,
+    "by": "Programme admin",
+    "at": "2026-11-24T20:16:04.230Z"
+  },
+  "e6cf5c0a-c3bc-47cb-8d17-bfe70ae081a2": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-27T22:53:20.966Z"
+  },
+  "a8873c75-1a39-4689-bbc7-b41507234fc5": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-27T23:05:20.966Z"
+  },
+  "f7d63d89-262a-413c-989b-855b01889f9e": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-27T23:17:20.966Z"
+  },
+  "dd31d6d8-565a-4921-b377-b29c698154de": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-27T23:29:20.966Z"
+  },
+  "417b3eea-3eee-4c87-8100-b8ef90a829ee": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-27T23:41:20.966Z"
+  },
+  "0b213b4a-dc8c-4b22-939d-233fd44ceb6c": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-29T18:49:47.805Z"
+  },
+  "6d0a1632-6de7-45dd-b8bb-0f3a726211f9": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-29T19:01:47.805Z"
+  },
+  "4823653b-5291-490f-9b44-10aa5a85fe8f": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-29T19:13:47.805Z"
+  },
+  "b9b8bce1-a98d-4631-af83-0a3317c936c3": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-29T19:25:47.805Z"
+  },
+  "d3d3aa1e-62db-40ab-88db-23cb93cef008": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-29T19:37:47.805Z"
+  },
+  "9fbd29f5-aef7-40fd-95fd-1db3c85d932c": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-29T08:04:40.643Z"
+  },
+  "4fc5b831-634d-4228-ad1c-761dfe816d5b": {
+    "verified": false,
+    "by": "Programme admin",
+    "at": "2026-11-29T08:16:40.643Z"
+  },
+  "a4ef0b09-7620-44dd-b96f-5a3b6c1a8247": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-29T08:28:40.643Z"
+  },
+  "4d21a659-e82b-4ea9-a13a-fb76944b1e43": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-29T08:40:40.643Z"
+  },
+  "e706d6c0-3594-49e2-b9d7-2b9092b9121a": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-24T20:01:12.147Z"
+  },
+  "0c2d4b7d-3cf2-438d-bab2-e4d41f1897cb": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-24T20:13:12.147Z"
+  },
+  "154ae683-7171-4d4c-8939-82733f58b626": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-24T20:25:12.147Z"
+  },
+  "3188e434-99c8-4d90-a7bd-ae42b7a17fec": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-24T20:37:12.147Z"
+  },
+  "f2bee693-1e66-468a-88ea-dd0c70e06f78": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-24T20:49:12.147Z"
+  },
+  "64c1005b-1eb3-4cc6-9ab0-45d549268807": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-26T06:51:17.747Z"
+  },
+  "8f75f17f-0cf8-4703-95e6-8c0911f00569": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-26T07:03:17.747Z"
+  },
+  "6e28e7aa-c715-4d7b-a109-7077365f0622": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-26T07:15:17.747Z"
+  },
+  "9c50c0f2-859a-4ae8-855b-200e05a0089d": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-30T21:35:14.139Z"
+  },
+  "cf812594-253f-42d2-8bcf-85862a97e6d6": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-30T21:47:14.139Z"
+  },
+  "9b84981f-1a69-4232-9442-644d98c81f0a": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-30T21:59:14.139Z"
+  },
+  "10375ec2-7c08-41e4-9595-0144258a1e23": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-30T22:11:14.139Z"
+  },
+  "e1c6a8f9-5fa1-4884-9de6-b6fbcd5d1a38": {
+    "verified": false,
+    "by": "Programme admin",
+    "at": "2026-11-20T22:58:34.306Z"
+  },
+  "b29179dd-1033-4e7c-b531-62ce4c9a8275": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-20T23:10:34.306Z"
+  },
+  "964de6f7-410a-4353-a40e-a355bf82ad55": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-20T23:22:34.306Z"
+  },
+  "9eb2d44e-e4ab-46cd-a123-957aba39452a": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-20T23:34:34.306Z"
+  },
+  "bc7250f9-4791-4f4b-ae54-a1da6a7c89dd": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-20T23:46:34.306Z"
+  },
+  "800f26fb-0bd6-4228-9d3c-0a8e4e853d07": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-20T23:58:34.306Z"
+  },
+  "438ee8e0-6207-4bb4-a121-efd963829017": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-12-01T00:10:49.030Z"
+  },
+  "c3d0101c-f26b-402b-8b0f-01120170d4f2": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-12-01T00:22:49.030Z"
+  },
+  "0da275ac-ca37-4744-abd7-66a84173f039": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-12-01T00:34:49.030Z"
+  },
+  "570b369b-c54f-44f6-b564-4e94f1d674fe": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-12-01T00:46:49.030Z"
+  },
+  "a9fc622f-3fc1-4c5b-9212-5deb2d0f40aa": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-18T20:05:10.453Z"
+  },
+  "1c0d6497-e047-4be9-8918-5f0ee9055bba": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-18T20:17:10.453Z"
+  },
+  "21c0beda-8220-4907-98e7-78ab3b17d0b4": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-18T20:29:10.453Z"
+  },
+  "5c335653-1622-4c2b-b363-d045fc2c6da1": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-18T20:41:10.453Z"
+  },
+  "2c7965df-32bb-4dc4-9f91-a8626b95c5c8": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-18T20:53:10.453Z"
+  },
+  "59bc9d67-aa2c-4b43-8405-55cfdecc951a": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-23T01:20:46.397Z"
+  },
+  "c17f1618-e23d-4868-8318-d1f1d57a3609": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-23T01:32:46.397Z"
+  },
+  "99b2b9d9-19c4-436b-9091-3f9a048aecde": {
+    "verified": false,
+    "by": "Programme admin",
+    "at": "2026-11-23T01:44:46.397Z"
+  },
+  "129d802c-fa4b-4fea-b4b4-9aa99de86766": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-23T01:56:46.397Z"
+  },
+  "52542c33-9702-4166-b7b4-4766b2d3d659": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-14T04:36:01.507Z"
+  },
+  "1901a60f-2231-4892-9100-04bb8cad2069": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-14T04:48:01.507Z"
+  },
+  "8c0dc115-250a-4090-b613-4104152b2752": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-14T05:00:01.507Z"
+  },
+  "669f8091-8e19-4f9d-bbf6-c31d4544614a": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-14T05:12:01.507Z"
+  },
+  "3a0a20df-3da6-4115-ad46-a38e47573472": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-22T16:35:14.256Z"
+  },
+  "1417aa9b-ed16-4492-8ffd-35c6155db582": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-22T16:47:14.256Z"
+  },
+  "b717c56d-4c94-4949-ab4b-6ae05c07ff0b": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-22T16:59:14.256Z"
+  },
+  "4688a2b3-daf1-4943-8034-714a3144d250": {
+    "verified": true,
+    "by": "Selection panel",
+    "at": "2026-11-22T17:11:14.256Z"
+  },
+  "50de88a4-7100-45d0-a365-d28a2b3f331d": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-29T12:13:55.867Z"
+  },
+  "c3442385-ed9a-4cd1-be5e-7f854b3a2677": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-29T12:25:55.867Z"
+  },
+  "78e20cdb-4861-4f3b-b151-f8d485e2fed3": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-29T12:37:55.867Z"
+  },
+  "ce7145bf-e110-47a6-8350-c0607d0334bc": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-28T18:37:25.773Z"
+  },
+  "449ac6ae-ac1c-47f7-9b33-f9f5672c29e9": {
+    "verified": false,
+    "by": "Programme admin",
+    "at": "2026-11-28T18:49:25.773Z"
+  },
+  "c83eca63-616d-40a5-8b62-b2969b8dd79f": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-28T19:01:25.773Z"
+  },
+  "3529659a-de4b-409e-9b81-5a3c95dc8c9e": {
+    "verified": true,
+    "by": "Programme admin",
+    "at": "2026-11-28T19:13:25.773Z"
+  }
+}

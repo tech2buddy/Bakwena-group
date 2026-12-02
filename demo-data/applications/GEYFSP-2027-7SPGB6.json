@@ -1,0 +1,63 @@
+{
+  "id": "494fa4c2-bc76-4788-8812-d613a0c2e795",
+  "reference": "GEYFSP-2027-7SPGB6",
+  "applicantType": "individual",
+  "fullName": "Mpho Mashaba",
+  "email": "mpho.mashaba24@example.com",
+  "phone": "+27798305776",
+  "idNumber": "0311071261086",
+  "dateOfBirth": "2003-11-06",
+  "ageAtClose": 23,
+  "declinedDeclarations": [
+    "5.4"
+  ],
+  "answers": {
+    "citizen": "yes",
+    "resident": "yes",
+    "poultry_interest": "yes",
+    "id_number": "0311071261086",
+    "applicant_type": "individual",
+    "email": "mpho.mashaba24@example.com",
+    "phone": "+27798305776",
+    "can_afford": "yes",
+    "sign_name": "Mpho Mashaba",
+    "confirm_true": "yes",
+    "confirm_popia": "yes",
+    "h_structure": "yes",
+    "h_predator": "yes",
+    "h_ventilation": "no",
+    "h_lockable": "yes",
+    "h_chick_feeders": "no",
+    "h_heat": "no",
+    "h_bedding": "yes",
+    "h_layer_feeders": "no",
+    "h_water": "no",
+    "income_sources": [
+      "Full salaried income"
+    ],
+    "d_5_1": "yes",
+    "d_5_2": "yes",
+    "d_5_3": "yes",
+    "d_5_4": "no",
+    "d_5_5": "yes",
+    "full_name": "Mpho Mashaba",
+    "address": "459 Rabe Street",
+    "city": "Thokoza",
+    "postal_code": "1556",
+    "education": "ABET / No formal education",
+    "gender": "Female",
+    "disability": "no",
+    "poultry_active": "yes"
+  },
+  "documents": {
+    "doc_cv": "fccc102c-9bed-43ce-ad48-512c6e0c8dbc",
+    "doc_references": "8a6863e7-3060-462b-98ff-be78d7247546",
+    "doc_id": "294d4927-5be9-43f0-aeee-f4dde7d98bcb",
+    "doc_site_address": "8ec011ef-7f17-44a8-8d9d-732a5e342f40",
+    "doc_education": "e342eeef-4579-4265-8f3e-d0a07c551b2b",
+    "doc_personal_address": "7c9c2ac8-ea74-4fcd-b654-1e4e6d7e693b"
+  },
+  "status": "submitted",
+  "createdAt": "2026-12-02T01:50:41.019Z",
+  "demo": true
+}
