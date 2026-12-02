@@ -1,0 +1,15 @@
+{
+  // Cloudflare Workers settings for geyfsp.bakwenagroup.co.za. See README → "Deploying to Cloudflare".
+  // Secrets (Supabase key, session secret, email key) are NOT kept here: add them with
+  // `npx wrangler secret put NAME` or in the Cloudflare dashboard.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "geyfsp",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "observability": { "enabled": true }
+}
